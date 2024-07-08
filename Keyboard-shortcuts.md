@@ -1,6 +1,4 @@
-# Available keyboard shortcuts
-
-## As of alpha1
+# As of v1-alpha
 * `Ctrl + R` - Reloads the current webpage
 * `Alt + left arrow` - Go back
 * `Alt + right arrow` - Go forward
